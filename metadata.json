@@ -1,0 +1,5 @@
+{
+  "name": "Spotify Clone",
+  "description": "A pixel-perfect Spotify UI clone with responsive layout, sidebar navigation, music library, and a functional now-playing bar.",
+  "requestFramePermissions": []
+}
